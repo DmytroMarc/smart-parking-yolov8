@@ -9,9 +9,9 @@ while True:
         break  
     
     frame = cv2.resize(frame, (1368,768)) 
-    cv2.imshow('Camera', frame)  # Отображение кадра в окне 'Camera'
+    cv2.imshow('Camera', frame)  
     
-    # Добавьте какую-то логику для завершения цикла, например, нажатие клавиши 'q'
+    
     if cv2.waitKey(1) & 0xFF == ord('q'):
         break
 
